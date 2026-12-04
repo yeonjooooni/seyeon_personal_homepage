@@ -66,9 +66,12 @@ content:
         description: |
           **LUDIUS: A Benchmark for Embodied Social Intelligence in Everyday Human-Robot Interactions**
 
-          Chaewon Kim, Sangheon Lee, **Seyeon Choi**, Kangwook Lee, Yea Seul Kim
+          Chaewon Kim<sup>*</sup>, Sangheon Lee<sup>*</sup>, **Seyeon Choi**, Kangwook Lee, Yea Seul Kim
 
           [[paper]](https://arxiv.org/abs/2611.34328)
+
+          <sub><sup>*</sup> Co-first authors</sub><br>
+          <sub>Work done during my internship at Ludo Robotics.</sub>
 
       - layout: left
         title: NeurIPS 2026 (E&D Track)
