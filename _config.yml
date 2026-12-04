@@ -62,6 +62,15 @@ content:
     layout: list
     content:
       - layout: left
+        title: arxiv
+        description: |
+          **LUDIUS: A Benchmark for Embodied Social Intelligence in Everyday Human-Robot Interactions**
+
+          Chaewon Kim, Sangheon Lee, **Seyeon Choi**, Kangwook Lee, Yea Seul Kim
+
+          [[paper]](https://arxiv.org/abs/2611.34328)
+
+      - layout: left
         title: NeurIPS 2026 (E&D Track)
         description: |
           **WebArena-Pro: A Heterogeneous, Multimodal, Reproducible Benchmark for Web Agents**
